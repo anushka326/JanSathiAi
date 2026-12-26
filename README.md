@@ -193,3 +193,13 @@ pytest tests/test_security_audit.py
 * **Rate Limiting**: RateLimitMiddleware blocks spam requests based on request limits per IP.
 * **Security Headers**: Injected headers prevent clickjacking, MIME sniffing, and enforce SSL.
 * **Input Sanitization**: API inputs are filtered to prevent SQL/NoSQL injection attacks.
+
+---
+
+## Project attribution
+
+[![Maintainer](https://img.shields.io/badge/Maintainer-Anushka%20Pise-blue)](https://github.com/anushka326)
+
+Contributor credits: [@anushka326](https://github.com/anushka326) and [@Prachi-44](https://github.com/Prachi-44), as recorded in the repository's commit history.
+
+Canonical repository: [anushka326/JanSathiAi](https://github.com/anushka326/JanSathiAi). See [copyright and attribution](COPYRIGHT.md) for ownership scope and contributor credits.
